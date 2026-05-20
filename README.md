@@ -22,13 +22,13 @@ This platform replaces informal WhatsApp and social media appeals for emergency 
 |---|---|---|
 | Yashwanth R | Team Lead / DevOps | GitHub management, server deployment, PR reviews |
 | Sunil S D | DevOps / Database | MySQL setup, Nginx config, DB maintenance |
-| Ullas | Backend Lead | Auth APIs, master data, API structure |
+| Ullas | Backend | Auth APIs, master data, API structure |
 | Tejas A | Backend | OTP / SMS, forgot password, notifications |
-| Syed Aadil | Backend | Donor list APIs, blood request CRUD, search |
+| Syed Aadil | Backend Lead | Donor list APIs, blood request CRUD, search |
 | Varsha N | Backend | Donor registration API, eligibility logic, audit logs |
-| Vibha | Frontend Lead | Login UI, forgot password UI, design system |
+| Vibha | Frontend | Login UI, forgot password UI, design system |
 | Yashas M V | Frontend | Home dashboard UI, charts, API integration |
-| Yashaswini I V | Frontend | Donor list UI, filter panel, pagination |
+| Yashaswini I V | Frontend Lead| Donor list UI, filter panel, pagination |
 | Mathan | Frontend | Donor registration form UI, file upload |
 
 ---
@@ -125,8 +125,8 @@ If not installed:
 ### Step 2 — Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-ORG/blood-donor-platform.git
-cd blood-donor-platform
+git clone https://github.com/yash5755/blood-donation.git
+cd blood-donation
 ```
 
 ---
